@@ -1,0 +1,15 @@
+{
+    "users": {
+      "uid1": {
+        "phoneNumber": "7774801188",
+        "uid": "ixiWvhz0RdQu3bDZuzQfuuuoFiM2",
+        "isAdmin": true
+      },
+      "uid2": {
+        "phoneNumber": "+0987654321",
+        "uid": "uid2",
+        "isAdmin": false
+      }
+    }
+  }
+  
